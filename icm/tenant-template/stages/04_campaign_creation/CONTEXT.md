@@ -20,3 +20,7 @@ Produce a concrete artifact for this stage. Classify risk. Create approval if re
 ## Verify
 
 No public, financial, legal, youth, donor, or grant-submission action happens without approval.
+
+## Groundwork service delivery
+
+For a recurring nonprofit fundraising campaign or printable fundraising kit, use [Groundwork Campaign Kit](references/GROUNDWORK-CAMPAIGN-KIT.md). This reference composes existing capabilities; client truth and approval remain tenant-owned. Do not publish or collect funds from a draft.
