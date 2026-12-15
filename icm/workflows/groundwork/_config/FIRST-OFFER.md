@@ -1,45 +1,31 @@
-# Groundwork — Simple Offer (Plain English)
+# Groundwork — Simple Offer (Done For You → 3-Month Boutique Partner)
 
 > **The promise:** When a funder looks your nonprofit up, you look real, safe, and ready to fund.
 > **How it works:** We do the work. You approve important words. You see proof.
+> **Built with:** `vibe-engineering/skills/offer-architect` (Nonprofit Framework).
 
 ---
 
-## Why Nonprofits Lose Funding (Before Anyone Calls Back)
-When a grant maker or donor hears your name, they spend **2 minutes** checking you online:
-1. They Google your name.
-2. They check your IRS record.
-3. They open your website on their phone.
-4. They look for proof you are safe to fund (board, privacy policy, working donate button).
+## Two Clear Ways to Work With Us
 
-Most small nonprofits lose trust over **tiny, fixable mistakes** — like a mismatched name, a broken donate button, or a missing privacy page.
-
----
-
-## 3 Simple Steps (No Confusing Menus)
-
-| Step | Name | Price | What Changes For You |
-|---|---|---|---|
-| **1** | **Free Funder Checkup** | **\$0** | **Know where you stand in 2 days.** We look at your public site and IRS record and send you the top 3 things a funder would worry about. Private — never shared. |
-| **2** | **Funder-Ready Quick Fix** *(Start Here)* | **\$500** *(fixed fee)* | **Stop losing trust this week.** We check your whole online footprint, **fix your 5 biggest small problems for you**, and give you a 1-page Funder Checklist you can keep forever. |
-| **3** | **Full Cleanup** *(Only if you need more)* | **\$2,500–\$5,000** *(fixed fee)* | **Everything fixed and proven in 2–4 weeks.** We repair the rest of your site, records, and listings, test it on real phones, and show before-and-after proof. |
-
-- **Zero wasted money:** If you book a Full Cleanup within 30 days, **every dollar of your \$500 counts toward it.**
-- **Keep everything:** Even if you stop after Step 2, you keep the full report and 1-page Funder Checklist.
-- **Want us to keep it clean?** Optional Monthly Care (**\$500/mo**) keeps your site and listings updated so nothing breaks before your next grant.
-- **Smaller or bigger budget?** Step 3 scales fairly with your nonprofit's annual budget (see [Pricing Baseline](pricing.md)).
+| Category | Offer | Price | Time | What Changes For You |
+|---|---|---|---|---|
+| **Free Entry** | **Free Funder Checkup** | **\$0** | 2 days | Know where you stand. We check your public site + IRS record and show you the top 3 things a funder would worry about. 100% private. |
+| **Done For You (DFY)** *(Start Here)* | **Funder-Ready Quick Fix** | **\$500** *(under \$100K budget)*<br>**\$1,500** *(Full Audit + Quick Fixes)* | 7–14 days (one-off) | **Fix the scary stuff fast.** We check your whole online footprint, **fix your top 5 small problems for you**, and give you a 1-page Funder Checklist you keep forever. |
+| **Done With You (DWY)** *(Boutique — Capped Slots)* | **Funder-Ready Partner** | **\$1,500 – \$2,500/mo** *(sliding scale by budget)* | **3-Month Minimum** *(max 4 orgs per pod)* | **Real results aren't overnight.** Work 1-on-1 with our team. We rebuild & repair your full footprint, keep listings & grant-readiness current, and give you **24/7 AI agent access + <24-hour human response**. |
 
 ---
 
-## Our 4 Trust Rules (Always)
-1. **Flat prices only.** You can put our fee in a grant budget. We never take a cut of your grant.
-2. **You approve sensitive words.** Nothing about donations, taxes, or youth safety goes live without your written OK.
-3. **Real proof, not guesses.** A second checker verifies every fix before we call it done.
-4. **Honest limits.** We are not lawyers or accountants. When a lawyer should look at something, we flag it clearly.
+## Smart Guarantees (No Gimmicks)
+1. **100% Carry-Over Credit:** Start with Done For You (\$500–\$1,500). If you step into our 3-Month Boutique Partner within 30 days, **every dollar carries over into Month 1**, plus we stack a free **Funder Document Folder setup** on top.
+2. **Keep-Everything Ownership:** You own your site, checklist, roadmap, and UJIMA workspace from Day 1 — even if we stop working together.
+3. **72-Hour Spec-Miss Fix:** A second independent checker verifies every fix. If an agreed item misses its written checklist, we fix that exact item within 72 hours.
+4. **24-Hour Response SLA:** Your AI agent captures requests 24/7; a human on your assigned team responds within 24 business hours (or we credit a day of retainer).
 
 ---
 
-## How We Get Our First 5 Clients (Simple Plan)
-1. Pick 5 small US nonprofits or fiscally sponsored projects.
-2. Send a short, friendly note offering a **Free 2-Minute Funder Checkup (\$0)** (never send unsolicited criticism — wait for their "yes").
-3. Show them their top 3 gaps on a 15-minute call → offer the **\$500 Funder-Ready Quick Fix**.
+## Nonprofit Compliance Rules (Always)
+- **Flat fees only.** Fits in a grant budget. We never take a cut of your grant (zero % of award).
+- **Honest limits.** Not legal, tax, or accounting advice. Legal items are flagged `LEGAL REVIEW REQUIRED`.
+- **Zero fake proof.** No fake logos, quotes, or numbers — ever.
+- **Pricing baseline:** See [Pricing Baseline](pricing.md) (owner approval required before public launch).
