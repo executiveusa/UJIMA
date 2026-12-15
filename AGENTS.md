@@ -138,6 +138,18 @@ One stage reads only its own permitted inputs plus explicitly linked prior outpu
 
 ## Engineering law
 
+**Vibe Engineering** (`.vibe/manifest.json`, pinned from `executiveusa/vibe-engineering`) + **ICM Architect** (`icm/`, `_tools/links.py`) are the mandatory core engine for every agent working in this codebase.
+
+Canonical Vibe artifact lifecycle:
+
+`INTENT → SPEC → PLAN → BUILD → PROOF → COUNCIL → JUDGE → SHIP → OPERATE`
+
+Mandatory agent gates:
+
+- **ICM Walk Test (required)**: every agent must pass `npm run icm:walk` (and `python -I _tools/links.py icm/workflows/groundwork` when Python is available) before claiming work complete.
+- **Groundwork program workflow**: consolidated inside UJIMA at `icm/workflows/groundwork/` (not a separate app). First-offer architecture lives at `icm/workflows/groundwork/_config/FIRST-OFFER.md` (engineered with `https://github.com/frazras/hormozi-offers.git` under fixed-fee nonprofit compliance rules).
+- **Show-Me visual law**: present human-facing plans, offers, and architectures visually in ELI5 style (`show-me-eli5-visual`).
+
 For substantial builds follow the Vibe / Loop Engineering lifecycle:
 
 `INTAKE → DISCOVERY → ARCHITECTURE → GRAPH → SPEC → SLICE → BUILD → VERIFY → GAUNTLET → RELEASE → LEARN`
@@ -148,7 +160,7 @@ Rules:
 - target architecture before code;
 - acceptance gates before build;
 - one bounded reversible slice;
-- builder does not self-approve;
+- builder does not self-approve; Judge returns `SHIP` or `HOLD`;
 - failing gates are repaired, not lowered;
 - exact revision + rollback before release;
 - production verified only after live runtime proof.

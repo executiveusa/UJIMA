@@ -1,0 +1,6 @@
+{
+  "stage": "04_readiness",
+  "status": "ready",
+  "runtime": "packages/core/src/groundwork-readiness.js",
+  "gate": "independent_evidence_verification"
+}

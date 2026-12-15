@@ -1,0 +1,6 @@
+{
+  "stage": "01_identity",
+  "status": "ready",
+  "runtime": "packages/core/src/groundwork-identity.js",
+  "gate": "independent_evidence_verification"
+}

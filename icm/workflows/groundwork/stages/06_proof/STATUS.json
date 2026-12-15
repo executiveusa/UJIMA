@@ -1,0 +1,6 @@
+{
+  "stage": "06_proof",
+  "status": "ready",
+  "runtime": "services/mission-api/src/agent/groundwork.js",
+  "gate": "judge_ship_or_hold"
+}

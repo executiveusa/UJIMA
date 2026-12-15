@@ -1,0 +1,6 @@
+{
+  "stage": "02_trust",
+  "status": "ready",
+  "kb": "icm/workflows/groundwork/_config/kb/checklist.yaml",
+  "gate": "human_or_independent_review"
+}

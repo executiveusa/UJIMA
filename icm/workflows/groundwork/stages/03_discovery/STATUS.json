@@ -1,0 +1,6 @@
+{
+  "stage": "03_discovery",
+  "status": "ready",
+  "kb": "icm/workflows/groundwork/_config/kb/presence-directory.yaml",
+  "gate": "independent_evidence_verification"
+}

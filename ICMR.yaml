@@ -8,6 +8,10 @@ routing:
   root_context: CONTEXT.md
   architecture: docs/UJIMA-ARCHITECTURE.md
   doctrine: _shared/doctrine/HEART-AND-SOUL.md
+  vibe_manifest: .vibe/manifest.json
+  groundwork_workflow: icm/workflows/groundwork/CONTEXT.md
+  groundwork_first_offer: icm/workflows/groundwork/_config/FIRST-OFFER.md
+  walk_test: scripts/icm-walk-test.mjs
   tenant_root: icm/tenants
   grant_vertical_repository: executiveusa/grant-agent
 

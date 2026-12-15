@@ -11,6 +11,8 @@ UJIMA is a sovereign, installable agentic operating system for mission-driven or
 ## Route by task
 
 - Product identity / architecture / runtime → this repository root + `docs/UJIMA-ARCHITECTURE.md`
+- Core governance engine → `.vibe/manifest.json` + `.vibe/VIBE_HOUSE_STANDARD.md` (`npm run icm:walk` mandatory)
+- Groundwork program & first offer → `icm/workflows/groundwork/CONTEXT.md` + `icm/workflows/groundwork/_config/FIRST-OFFER.md`
 - Tenant truth → `icm/tenants/<tenant>/`
 - ASC3ND-specific work → `icm/tenants/asc3nd/` and routed client repositories
 - Grants → UJIMA contract here, domain implementation in `executiveusa/grant-agent`

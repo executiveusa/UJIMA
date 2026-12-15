@@ -10,6 +10,7 @@
   ],
   "scripts": {
     "guard:repo": "node scripts/repo-boundary-guard.mjs",
+    "icm:walk": "node scripts/icm-walk-test.mjs",
     "guard:policy": "node scripts/agenix-policy-guard.mjs",
     "guard:deploy": "node scripts/sovereign-deployment-guard.mjs",
     "test:policy": "node scripts/test-agenix-policy-guard.mjs",

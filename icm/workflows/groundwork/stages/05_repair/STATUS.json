@@ -1,0 +1,5 @@
+{
+  "stage": "05_repair",
+  "status": "ready",
+  "gate": "human_approval_and_rollback"
+}
