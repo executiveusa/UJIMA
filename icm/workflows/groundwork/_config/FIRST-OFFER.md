@@ -1,40 +1,45 @@
-# Groundwork First Offer — Grand Slam Offer Architecture
+# Groundwork — Simple Offer (Plain English)
 
-> **Source frameworks:** `frazras/hormozi-offers` (*$100M Offers* & *$100M Money Models*) applied under UJIMA's nonprofit compliance rules and [Pricing Baseline](pricing.md).
-> **Status:** Owner approval required before publishing public prices or launching outreach.
+> **The promise:** When a funder looks your nonprofit up, you look real, safe, and ready to fund.
+> **How it works:** We do the work. You approve important words. You see proof.
 
-## 1. The Value Equation (Why Nonprofits Buy)
-- **Dream Outcome:** When a funder, grant officer, or donor looks you up, your website, IRS record, public listings, and legal basics hold up cleanly — so you are found, trusted, and ready to fund.
-- **Perceived Likelihood:** Backed by a 107-item nonprofit knowledge base, live ProPublica EIN verification, real mobile/a11y checks, and independent human verification (no generic checklist, no fake claims).
-- **Time Delay:** **48 hours** for the Free Footprint Scan; **7–14 days** for Groundwork Starter; **2–4 weeks** for a Repair Sprint.
-- **Effort & Sacrifice:** *"We handle it → You approve important decisions → You see proof."* You only supply site access, real photos/numbers, and written approval on sensitive wording.
+---
 
-## 2. The Money Model (4-Step Offer Ladder)
+## Why Nonprofits Lose Funding (Before Anyone Calls Back)
+When a grant maker or donor hears your name, they spend **2 minutes** checking you online:
+1. They Google your name.
+2. They check your IRS record.
+3. They open your website on their phone.
+4. They look for proof you are safe to fund (board, privacy policy, working donate button).
 
-| Step | Hormozi Role | Offer Name | Fixed Fee (Target) | What They Get | Margin & Scope Guard |
-|---|---|---|---|---|---|
-| **0** | Attraction Offer (Lead Magnet) | **Free Footprint Scan** | **$0** | 2-minute funder-view summary from public info only (IRS match, top 3 trust/mobile gaps). | Public info only. Never published. Delivered in 48 hrs. |
-| **1** | **First Paid Offer (Core Foot-in-the-Door)** | **Groundwork Starter** | **$500** *(under $100K budgets; sliding scale above)* | 1) Full 107-item / 20-category scored audit<br>2) **Up to 5 urgent XS/S fixes done for you** with before/after proof<br>3) **1-Page Funder Checklist** + **30/60/90 Roadmap**<br>4) **100% Credit Rollover** toward a Repair Sprint booked within 30 days | Max 5 XS/S fixes. 1 review round. No legal wording drafted without owner/counsel approval. |
-| **2** | Core Upsell | **Full Audit + Roadmap** *(or)* **Repair Sprint** | **$1,500** Audit / **$5,000** Sprint *(sliding scale)* | Audit: Full evidence report + 30/60/90 plan.<br>Sprint: Fixed-scope 2–4 week rebuild/repair with before/after proof + 2 review rounds. | 50% upfront. Credit Starter fee 100% if booked within 30 days. |
-| **3** | Continuity | **Monthly Groundwork Care** | **$500/mo** *($250–$1,500 sliding scale)* | ~4–5 hrs/mo: monthly re-scan, listing & content updates, change log. | Fixed monthly scope; rollover capped. |
+Most small nonprofits lose trust over **tiny, fixable mistakes** — like a mismatched name, a broken donate button, or a missing privacy page.
 
-### Sliding Scale (Budget-Based, Fixed Fee Only)
-- Under $100K annual budget: **0.5x** (Starter stays **$500** fixed)
-- $100K–$500K: **0.75x**
-- $500K–$2M: **1.0x**
-- Over $2M: **1.5x–2.0x**
-- Fiscally sponsored projects: priced by the **project's own budget**, not the sponsor's.
+---
 
-## 3. Risk Reversal & Trust Guarantees (Compliant)
-- **100% Credit Guarantee:** Every dollar of the $500 Starter fee credits directly toward a Repair Sprint booked within 30 days.
-- **Keep-Everything Guarantee:** Even if you never hire us for a sprint, you keep the full scored audit, 1-page Funder Checklist, and 30/60/90 roadmap to execute with your own team.
-- **Proof-First Guarantee:** Every fix ships with before/after evidence verified by an independent checker — not self-graded.
+## 3 Simple Steps (No Confusing Menus)
 
-## 4. Non-Negotiable Nonprofit Compliance Guardrails
-1. **Fixed fees only.** May be itemized as an allowable grant budget line where the funder permits. **NEVER contingent on winning a grant. ZERO percent-of-award pricing.**
-2. **Not legal, tax, or accounting advice.** Legal/safeguarding/registration items are delivered as counsel questions marked `LEGAL REVIEW REQUIRED`.
-3. **Privacy & dignity.** Never publish findings about a named organization; never fabricate testimonials, logos, or counts.
-4. **First 5-Prospect Outreach Loop (Go-To-Market):**
-   - Pick 5 small US nonprofits or fiscally sponsored projects (public info only).
-   - Send a 3-sentence personal note offering a **Free 2-Minute Funder Footprint Scan ($0)** — never attach unsolicited findings in cold outreach; wait for consent.
-   - Deliver the Free Scan → offer the **$500 Groundwork Starter** on the debrief call → roll into Sprint or Monthly Care.
+| Step | Name | Price | What Changes For You |
+|---|---|---|---|
+| **1** | **Free Funder Checkup** | **\$0** | **Know where you stand in 2 days.** We look at your public site and IRS record and send you the top 3 things a funder would worry about. Private — never shared. |
+| **2** | **Funder-Ready Quick Fix** *(Start Here)* | **\$500** *(fixed fee)* | **Stop losing trust this week.** We check your whole online footprint, **fix your 5 biggest small problems for you**, and give you a 1-page Funder Checklist you can keep forever. |
+| **3** | **Full Cleanup** *(Only if you need more)* | **\$2,500–\$5,000** *(fixed fee)* | **Everything fixed and proven in 2–4 weeks.** We repair the rest of your site, records, and listings, test it on real phones, and show before-and-after proof. |
+
+- **Zero wasted money:** If you book a Full Cleanup within 30 days, **every dollar of your \$500 counts toward it.**
+- **Keep everything:** Even if you stop after Step 2, you keep the full report and 1-page Funder Checklist.
+- **Want us to keep it clean?** Optional Monthly Care (**\$500/mo**) keeps your site and listings updated so nothing breaks before your next grant.
+- **Smaller or bigger budget?** Step 3 scales fairly with your nonprofit's annual budget (see [Pricing Baseline](pricing.md)).
+
+---
+
+## Our 4 Trust Rules (Always)
+1. **Flat prices only.** You can put our fee in a grant budget. We never take a cut of your grant.
+2. **You approve sensitive words.** Nothing about donations, taxes, or youth safety goes live without your written OK.
+3. **Real proof, not guesses.** A second checker verifies every fix before we call it done.
+4. **Honest limits.** We are not lawyers or accountants. When a lawyer should look at something, we flag it clearly.
+
+---
+
+## How We Get Our First 5 Clients (Simple Plan)
+1. Pick 5 small US nonprofits or fiscally sponsored projects.
+2. Send a short, friendly note offering a **Free 2-Minute Funder Checkup (\$0)** (never send unsolicited criticism — wait for their "yes").
+3. Show them their top 3 gaps on a 15-minute call → offer the **\$500 Funder-Ready Quick Fix**.
