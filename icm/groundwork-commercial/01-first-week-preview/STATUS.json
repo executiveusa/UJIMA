@@ -1,0 +1,1 @@
+{"status":"candidate","approval":"not_approved","proof":["repo_guard_on_fetched_files","11_native_node_assertions","syntax_checks"],"pending":["full_ci","http_integration_test","independent_review","runtime_verification"],"production":"not_deployed","next":"verify draft PR and then expose through authenticated client journey"}

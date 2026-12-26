@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { createRepositories } from '@asc3nd/db';
+import { buildGroundworkFirstWeek } from '@asc3nd/core/groundwork-first-week';
 import { buildGroundworkReadinessEvidence } from '@asc3nd/core/groundwork-readiness';
 import { lookupGroundworkIdentityByEin, normalizeEin } from '@asc3nd/core/groundwork-identity';
 import { registerAgentArtifact } from '@asc3nd/core/agent-service';
@@ -62,6 +63,20 @@ export function getGroundworkMission(req, res) {
     const scope = resolveGroundworkMissionScope({ tenantId, missionId: req.params.missionId });
     const work = getClientMissionWorkState(scope);
     return agentSuccess(res, { mission: scope.mission, work });
+  } catch (error) {
+    return respondError(res, error);
+  }
+}
+
+// Preview only. Reuse tenant profile and durable goal scope; never mutate a mission.
+export async function getGroundworkFirstWeek(req, res) {
+  try {
+    const tenantId = loadAgentTenantId(req);
+    const scope = resolveGroundworkMissionScope({ tenantId, missionId: req.params.missionId });
+    const profile = await createRepositories().tenant.readProfile(tenantId);
+    const plan = buildGroundworkFirstWeek({ profile: profile || {}, objective: scope.mission.objective });
+    res.set?.('Cache-Control', 'no-store');
+    return agentSuccess(res, { plan });
   } catch (error) {
     return respondError(res, error);
   }
@@ -452,3 +467,4 @@ export async function collectGroundworkIdentity(req, res) {
     return respondError(res, error);
   }
 }
+
