@@ -63,7 +63,7 @@ export default function HomePage() {
           <h1 id="ujima-title" className={styles.heroHeadline}>Your nonprofit has enough work already.</h1>
           <p className={styles.heroTagline}>Tell UJIMA what needs doing. It handles the digital and administrative work, brings you in when judgment matters, and leaves proof.</p>
           <div className={styles.heroActions}>
-            <a href="/login?intent=groundwork" className={styles.primaryAction}>Run a Groundwork scan <span aria-hidden="true">→</span></a>
+            <a href="/groundwork" className={styles.primaryAction}>Get my free Groundwork plan <span aria-hidden="true">→</span></a>
             <a href="#groundwork" className={styles.secondaryAction}>See how UJIMA works</a>
           </div>
         </div>

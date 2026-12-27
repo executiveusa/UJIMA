@@ -17,6 +17,14 @@ describe('Groundwork first-week preview', () => {
     expect(JSON.stringify(plan)).not.toContain('SECRET');
     expect(plan.authority).toContain('no grant eligibility');
   });
+  it('accepts a self-reported preview and explicit capacity without claiming verification', () => {
+    const plan = buildGroundworkFirstWeek({profile:{orgName:'Garden',mission:'Feed neighbors',region:'Seattle',legalStatus:'fiscally sponsored'},objective:'Find funding',capacity:'60',source:'self_reported_preview'});
+    expect(plan.source).toBe('self_reported_preview');
+    expect(plan.weeklyMinutes).toBe(60);
+    expect(plan.questions).toEqual([]);
+    expect(plan.independentlyVerified).toBe(false);
+    expect(plan.authority).toContain('no grant eligibility');
+  });
   it('handles empty profiles without fabricating defaults', () => {
     const plan = buildGroundworkFirstWeek();
     expect(plan.organization).toBeNull();
