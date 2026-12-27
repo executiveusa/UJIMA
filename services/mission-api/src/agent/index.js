@@ -8,7 +8,7 @@ import { createArtifact } from './artifacts.js';
 import { createAsset, getAsset } from './assets.js';
 import { requestApproval } from './approvals.js';
 import clientChatRouter from './client-chat-router.js';
-import { getGroundworkMission, startGroundworkStage, blockGroundworkStage, verifyGroundworkArtifact, completeGroundworkStage, collectGroundworkReadiness, collectGroundworkIdentity } from './groundwork.js';
+import { getGroundworkFirstWeek, getGroundworkMission, startGroundworkStage, blockGroundworkStage, verifyGroundworkArtifact, completeGroundworkStage, collectGroundworkReadiness, collectGroundworkIdentity } from './groundwork.js';
 
 const router = Router();
 const auth = agentAuth();
@@ -34,6 +34,7 @@ router.get('/assets/:id', auth, getAsset);
 router.post('/approvals/request', auth, requestApproval);
 
 router.get('/groundwork/missions/:missionId', auth, getGroundworkMission);
+router.get('/groundwork/missions/:missionId/first-week', auth, getGroundworkFirstWeek);
 router.post('/groundwork/missions/:missionId/stages/:stageId/start', auth, startGroundworkStage);
 router.post('/groundwork/missions/:missionId/stages/:stageId/block', auth, blockGroundworkStage);
 router.post('/groundwork/missions/:missionId/evidence/:artifactId/verify', auth, verifyGroundworkArtifact);
@@ -42,3 +43,4 @@ router.post('/groundwork/missions/:missionId/readiness/collect', auth, collectGr
 router.post('/groundwork/missions/:missionId/identity/collect', auth, collectGroundworkIdentity);
 
 export default router;
+

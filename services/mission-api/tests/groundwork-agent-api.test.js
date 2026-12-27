@@ -674,3 +674,26 @@ describe('Groundwork Agent Service bridge', () => {
     expect(res.body.error.message).toBe('IDEMPOTENCY_KEY_REQUIRED');
   });
 });
+
+
+describe('Groundwork first-week route', () => {
+  it('authenticates, reads canonical tenant profile, and denies cross-tenant access', async () => {
+    const repos = createRepositories();
+    await repos.tenant.writeProfile(TENANT, { orgName:'Example org', mission:'Mentor youth', region:'WA', legalStatus:'unknown' });
+    const base = await startAgentServer();
+    const url = base + '/api/agent/groundwork/missions/' + MISSION + '/first-week';
+    expect((await fetch(url)).status).toBe(401);
+    const { rawKey } = createOperatorKey({ tenantId:TENANT,label:'pilot',scopes:['operator'],createdBy:'test' });
+    const before = readEvents({tenantId:TENANT,type:CLIENT_GROUNDWORK_STAGE_EVENT}).length;
+    const res = await fetch(url+'?tenantId=spoofed', { headers:{ authorization:'Bearer '+rawKey } });
+    expect(res.status).toBe(200);
+    expect(res.headers.get('cache-control')).toBe('no-store');
+    const {plan} = await res.json();
+    expect(plan.organization).toBe('Example org');
+    expect(plan.days).toHaveLength(7);
+    expect(readEvents({tenantId:TENANT,type:CLIENT_GROUNDWORK_STAGE_EVENT}).length).toBe(before);
+    // A valid key bound to a different tenant cannot see the mission.
+    const other = createOperatorKey({tenantId:'other',label:'other',scopes:['operator'],createdBy:'test'});
+    expect((await fetch(url,{headers:{authorization:'Bearer '+other.rawKey}})).status).toBe(404);
+  });
+});
