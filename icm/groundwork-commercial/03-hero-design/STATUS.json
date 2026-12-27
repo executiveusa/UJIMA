@@ -1,0 +1,13 @@
+{
+  "status": "art_direction_selected_copy_draft",
+  "owner_decision": "option_2",
+  "production": "unchanged",
+  "pending": [
+    "copy_approval",
+    "five_second_test",
+    "clean_art",
+    "responsive_build",
+    "independent_review",
+    "production_release"
+  ]
+}

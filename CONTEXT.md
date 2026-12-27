@@ -17,6 +17,7 @@ UJIMA is a sovereign, installable agentic operating system for mission-driven or
 - Engineering execution → workflow contract here; fleet supervisor is a replaceable runtime adapter
 - Browser/computer use → bounded operator contract; never canonical orchestration
 - Quality / engineering process → `AGENTS.md` + project skills + evidence gates
+- Public landing and brand art direction → `docs/brand/UJIMA-ART-DIRECTION.md`
 - Deployment → `deployment-lock.json`, `netlify.toml`, release evidence
 
 ## Canonical abstractions
