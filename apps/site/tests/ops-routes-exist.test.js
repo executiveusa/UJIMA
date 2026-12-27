@@ -48,10 +48,14 @@ describe('Phase 5 preserves route ownership boundaries', () => {
     expect(fs.existsSync(path.join(siteRoot, 'app/page.jsx'))).toBe(true);
   });
 
+  it('public Groundwork preview exists outside tenant and ops routes', () => {
+    expect(fs.existsSync(path.join(siteRoot, 'app/groundwork/page.jsx'))).toBe(true);
+  });
+
   it('only approved top-level application route groups exist', () => {
     const appDirs = fs.readdirSync(path.join(siteRoot, 'app'), { withFileTypes: true })
       .filter((e) => e.isDirectory())
       .map((e) => e.name);
-    expect(appDirs.sort()).toEqual(['api', 'app', 'auth', 'llms.txt', 'login', 'ops', 'workspaces'].sort());
+    expect(appDirs.sort()).toEqual(['api', 'app', 'auth', 'groundwork', 'llms.txt', 'login', 'ops', 'workspaces'].sort());
   });
 });
